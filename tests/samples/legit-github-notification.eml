@@ -1,0 +1,14 @@
+Return-Path: <notifications@github.com>
+Received: from out-21.smtp.github.com (out-21.smtp.github.com [192.30.252.204])
+	by mx.contoso.com with ESMTPS id def456; Tue, 08 Dec 2026 14:00:01 +0000
+Authentication-Results: mx.contoso.com; spf=pass smtp.mailfrom=github.com; dkim=pass header.d=github.com; dmarc=pass header.from=github.com
+From: "GitHub" <notifications@github.com>
+To: priya.sharma@contoso.com
+Subject: [contoso/api] Pull request #42 merged
+Date: Tue, 08 Dec 2026 14:00:00 +0000
+Message-ID: <pr42@github.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Your pull request was merged.
+View it on GitHub: https://github.com/contoso/api/pull/42
